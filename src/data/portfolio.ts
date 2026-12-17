@@ -1186,3 +1186,20 @@ export const PERSONAL_SIDE = [
       'Goa, Konkan, and Lonavala — Tokyo is next. I love history, I am learning Japanese for the culture and idea of craft, and I write on LinkedIn about what I build and what broke.',
   },
 ] as const;
+
+export interface Credential {
+  title: string;
+  issuer: string;
+  /** Optional, e.g. 'Jan 2026'. Shown before the issuer when set. */
+  date?: string;
+  /** Optional public verification URL. Adds a "Verify" link when set. */
+  verifyUrl?: string;
+}
+
+export const VERIFIED_CREDENTIALS: readonly Credential[] = [
+  { title: 'Advanced Python Certificate', issuer: 'CodeChef' },
+  { title: 'Advanced Python Programming', issuer: 'CodeChef' },
+  { title: 'Deep Agents', issuer: 'LangChain Academy' },
+  { title: '5-Star Rated in C++', issuer: 'HackerRank' },
+  { title: 'Postman Student Expert', issuer: 'Postman' },
+];
