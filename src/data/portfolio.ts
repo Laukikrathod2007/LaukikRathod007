@@ -361,3 +361,68 @@ export const EXPERIENCES: RichExperienceItem[] = [
     tech: ['Git', 'GitHub', 'Open source collaboration'],
   },
 ];
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'certifypro',
+    title: 'CertifyPro',
+    role: 'AI/ML Intern · VLED Lab, IIT Ropar',
+    context: 'Automated Certificate Pipeline · Used at Real Events',
+    tier: 'flagship',
+    oneLiner: 'Generated and emailed 500+ certificates with retries, cutting manual effort by 95%.',
+    description:
+      'Built end to end with FastAPI, SQLAlchemy, and pandas during the IIT Ropar VLED Lab internship and deployed on Render. Organizations request access, the owner approves them, and teams design a certificate, import recipients from CSV, Google Sheets, Google Forms or the API, then send. Every certificate is emailed as a PDF with its own QR code that anyone can verify.',
+    categories: ['ai-systems'],
+    diagramType: 'certifypro',
+    video: '/projects/videos/certifypro-demo.mp4',
+    screenshots: [
+      {
+        src: '/projects/certifypro-landing.webp',
+        alt: 'CertifyPro landing page: certificates you can prove, with a request access button and the credentials API',
+        caption: 'Landing · certificates you can prove',
+        position: 'left center',
+      },
+      {
+        src: '/projects/certifypro-design.webp',
+        alt: 'CertifyPro design editor placing the recipient name on a certificate of achievement with a QR code',
+        caption: 'Design · place the name, toggle fields',
+        position: 'center',
+      },
+      {
+        src: '/projects/certifypro-sources.webp',
+        alt: 'CertifyPro integrations: Google Forms, Google Sheets, CSV and API all feed one certificate pipeline',
+        caption: 'Forms, Sheets, CSV or API: one pipeline',
+        position: 'left center',
+      },
+      {
+        src: '/projects/certifypro-verify.webp',
+        alt: 'CertifyPro organization overview with recipients, delivered, opened and claimed counts',
+        caption: 'Overview · delivered, opened, claimed',
+        position: 'left top',
+      },
+      {
+        src: '/projects/certifypro-requests.webp',
+        alt: 'CertifyPro owner console reviewing an organization access request',
+        caption: 'Owner approves every access request',
+        position: 'right top',
+      },
+    ],
+    deterministicNote:
+      'Retry queue and persistent per-recipient email audit log guarantee no silent drops or duplicate dispatches.',
+    knownLimits:
+      'Scoped to batch participant CSV ingestion, certificate rendering, and tracked SMTP dispatch; assumes organizer-verified attendee rosters.',
+    highlights: [
+      'Generated and emailed 500+ certificates across real events, cutting manual effort by 95%.',
+      'Imports from CSV (with a dry run that flags duplicates and bad rows), Google Sheets, Google Forms or an idempotent API.',
+      'Every certificate carries its own QR code and public verify page, and can be revoked or restored at any time.',
+      'Tracks retries and keeps an audit log of every email attempt.',
+    ],
+    benchmarks: [
+      { label: 'Certificates Sent', value: '500+' },
+      { label: 'Effort Saved', value: '95%' },
+      { label: 'Deployment', value: 'Render' },
+    ],
+    stack: ['FastAPI', 'SQLAlchemy', 'pandas', 'Render'],
+    links: [{ label: 'GitHub (CertifyPro)', url: 'https://github.com/Laukikrathod2007/CertifyPro' }],
+  },
+];
