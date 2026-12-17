@@ -612,4 +612,44 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'GitHub (InBoxAI--Final)', url: 'https://github.com/Laukikrathod2007/InBoxAI--Final' },
     ],
   },
+  {
+    id: 'navcore',
+    title: 'NavCore',
+    role: 'Solo Research',
+    context: 'Offline Multilingual Hospital Navigation',
+    tier: 'flagship',
+    oneLiner: 'Offline multilingual hospital navigation with a deterministic route.',
+    description:
+      'Finds a hospital department from a Hindi, Marathi or English question and computes the route on a hospital graph. The LLM only rewords the result.',
+    categories: ['research', 'ai-systems', 'solo'],
+    diagramType: 'navcore',
+    screenshots: [
+      {
+        src: '/projects/navcore-kiosk.webp',
+        alt: 'NavCore Kiosk in Hindi mode routing a visitor from the main entrance to Cardiology, room 312 on floor 3, with an interactive floor map',
+        caption: 'Kiosk · Hinglish route to Cardiology, Rm 312',
+        position: 'left top',
+      },
+    ],
+    deterministicNote: 'The route is computed on a graph; the LLM only rewords it.',
+    knownLimits: 'Research prototype. Departments outside the hospital graph are not routed.',
+    highlights: [
+      'Works offline on CPU.',
+      'Handles English, Hindi, Marathi and mixed-language questions.',
+    ],
+    benchmarks: [
+      { label: 'Destination Accuracy', value: '76%', context: 'vs 39% keyword' },
+    ],
+    stack: [
+      'FastAPI',
+      'LangGraph',
+      'Qdrant',
+      'NetworkX',
+      'multilingual-e5-small',
+      'Whisper',
+      'Ollama',
+      'Next.js',
+    ],
+    links: [{ label: 'GitHub (NavCore)', url: 'https://github.com/Laukikrathod2007/NavCore' }],
+  },
 ];
