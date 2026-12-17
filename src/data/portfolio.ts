@@ -760,4 +760,41 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
   },
+  {
+    id: 'anumaan',
+    title: 'ANUMAAN',
+    role: 'With Aayush Deshpande · Team Maverick',
+    context: 'SIH 2026 · PS 26054, DRDO',
+    tier: 'more',
+    oneLiner: 'Digital twin & 20 Hz health monitor for UAV engines — zero LLM in diagnosis.',
+    description:
+      'Real-time UAV engine digital twin and health monitor built for DRDO problem statement PS 26054. Tracks 8 DRDO fault modes over 20 Hz telemetry with strictly deterministic diagnostics.',
+    categories: ['ai-systems', 'hackathons'],
+    diagramType: 'anumaan',
+    screenshots: [
+      {
+        src: '/projects/anumaan-landing.webp',
+        alt: 'ANUMAAN landing page: a dramatised simulated sortie with an oil pressure gauge, headline a redline speaks last',
+        caption: 'Landing · a redline speaks last',
+        position: 'left center',
+      },
+    ],
+    deterministicNote: 'Uses zero LLM in the safety-critical fault diagnosis path.',
+    knownLimits:
+      'Built around 8 defined DRDO fault signatures at 20 Hz using test telemetry rather than deployed flight airframes.',
+    highlights: [
+      'Covers 8 DRDO UAV engine fault modes.',
+      'Streams 20 Hz engine telemetry into a digital twin monitor.',
+      'Zero LLM involvement in fault classification.',
+    ],
+    benchmarks: [
+      { label: 'Telemetry Rate', value: '20 Hz' },
+      { label: 'DRDO Fault Modes', value: '8' },
+      { label: 'LLM in Diagnosis', value: '0%' },
+    ],
+    stack: ['Digital Twin', '20 Hz Telemetry', 'Deterministic Diagnostics'],
+    links: [
+      { label: 'GitHub (Team Maverick)', url: 'https://github.com/Aayush-Deshpande/Maverick' },
+    ],
+  },
 ];
