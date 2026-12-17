@@ -557,4 +557,59 @@ export const PROJECTS: ProjectItem[] = [
     ],
     links: [{ label: 'GitHub (build2026)', url: 'https://github.com/Laukikrathod2007/build2026' }],
   },
+  {
+    id: 'inboxiq',
+    title: 'InBoxIQ',
+    role: 'Solo',
+    context: 'Local-First Gmail Assistant',
+    tier: 'flagship',
+    oneLiner: 'Rebuilt from 57.6% false-hide rate down to 0.0% on 50 real emails with 100% precision.',
+    description:
+      'A local-first Gmail assistant that asks before it acts. Runs in dry-run mode by default where every action can be undone, validated by 63 CI tests.',
+    categories: ['ai-systems', 'solo'],
+    diagramType: 'inboxiq',
+    screenshots: [
+      {
+        src: '/projects/inboxiq-landing.webp',
+        alt: 'InBoxIQ landing page: the reversible inbox firewall, sorting mail into Needs you, Review and Hidden today',
+        caption: 'Landing · the reversible inbox firewall',
+        position: 'top',
+      },
+      {
+        src: '/projects/inboxiq-needs-you.webp',
+        alt: 'InBoxIQ Needs You view with a human-verification queue of low-confidence emails and Approve, Snooze and Ignore actions',
+        caption: 'Needs You · human-verification queue',
+        position: 'left top',
+      },
+    ],
+    deterministicNote:
+      'Runs in dry-run mode by default; every action requires explicit approval, is fully reversible, and is verified by 63 CI tests.',
+    knownLimits:
+      'Evaluation measured on 50 real inbox emails from my own account; dry-run mode blocks unconfirmed mutations by design.',
+    highlights: [
+      'First version hid 57.6% of important mail; after rebuild it hides 0.0% on the same 50 real emails.',
+      '100% precision on what it hides, backed by 63 passing CI tests.',
+      'Dry-run mode by default with full per-action undo history.',
+    ],
+    benchmarks: [
+      { label: 'Important Mail Hidden', value: '0.0%', context: 'down from 57.6%' },
+      { label: 'Hide Precision', value: '100%' },
+      { label: 'CI Tests', value: '63' },
+    ],
+    stack: [
+      'FastAPI',
+      'LangGraph',
+      'Ollama',
+      'React 19',
+      'Tailwind v4',
+      'SQLite',
+      'Gmail API',
+      'PyMuPDF',
+      'Pyodide',
+    ],
+    links: [
+      { label: 'Hugging Face Space', url: 'https://huggingface.co/spaces/Laukik007/inboxiq' },
+      { label: 'GitHub (InBoxAI--Final)', url: 'https://github.com/Laukikrathod2007/InBoxAI--Final' },
+    ],
+  },
 ];
