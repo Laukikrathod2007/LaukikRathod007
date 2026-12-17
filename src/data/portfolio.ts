@@ -869,3 +869,12 @@ export const HOW_I_WORK_PRINCIPLES = [
   'Never let the LLM make the final call; a deterministic layer decides.',
   'Publish the known limits next to the results.',
 ] as const;
+
+export const NAVCORE_METHOD_STEPS = [
+  { step: '01', title: 'Find the real user', detail: 'Start from actual constraints, dialects, and failure modes.' },
+  { step: '02', title: 'Measure a baseline', detail: 'Benchmark simple keyword or heuristic baselines before adding AI.' },
+  { step: '03', title: 'Split the problem', detail: 'Separate retrieval, routing, policy checks, and language rendering.' },
+  { step: '04', title: 'Fence the LLM', detail: 'Keep verdicts, routes, and diagnoses inside deterministic code.' },
+  { step: '05', title: 'Benchmark it', detail: 'Test across languages, edge cases, CPU latency, and real inputs.' },
+  { step: '06', title: 'Publish the limits', detail: 'Document synthetic gaps, false positives, and remaining failure modes.' },
+] as const;
