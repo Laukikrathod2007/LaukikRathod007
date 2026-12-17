@@ -289,4 +289,22 @@ export const EXPERIENCES: RichExperienceItem[] = [
     ],
     tech: ['Python', 'FastAPI', 'Pandas', 'SQLAlchemy', 'Pydantic', 'SMTP', 'Render', 'Git'],
   },
+  {
+    id: 'nvidia-6g',
+    role: '6G Developer Program Member',
+    organization: 'NVIDIA 6G Developer Program',
+    period: 'Dec 2026 – Present',
+    location: 'Remote · India',
+    isCurrent: true,
+    summary: 'Approved into the NVIDIA 6G Developer Program.',
+    details: [
+      'Approved into the NVIDIA 6G Developer Program to explore AI-native wireless and edge infrastructure.',
+      'Exploring Sionna and AI Aerial for AI-native 6G and edge workflows.',
+    ],
+    richDetails: [
+      { lead: 'Approved into the ', emphasis: 'NVIDIA 6G Developer Program', tail: ' to explore AI-native wireless and edge infrastructure.' },
+      { lead: 'Exploring ', emphasis: 'Sionna and AI Aerial', tail: ' for AI-native 6G and edge workflows.' },
+    ],
+    tech: ['NVIDIA Sionna', 'AI Aerial', 'Python', 'PyTorch'],
+  },
 ];
