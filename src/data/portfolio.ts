@@ -797,4 +797,26 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'GitHub (Team Maverick)', url: 'https://github.com/Aayush-Deshpande/Maverick' },
     ],
   },
+  {
+    id: 'campus-connect',
+    title: 'Campus Connect',
+    role: 'Builder',
+    context: 'Archive · In Progress',
+    tier: 'archive',
+    statusNote: 'In progress',
+    oneLiner: 'Flutter and Firebase app for student clubs and events with per-event capacity.',
+    description:
+      'Mobile platform built with Flutter and Firebase to manage university clubs, schedules, and strict per-event registration capacity.',
+    categories: ['solo'],
+    diagramType: 'campusconnect',
+    knownLimits: 'Still in active development; campus-wide rollout not launched yet.',
+    highlights: [
+      'Club discovery and event scheduling with per-event capacity enforcement.',
+      'Currently in active development.',
+    ],
+    stack: ['Flutter', 'Firebase'],
+    links: [
+      { label: 'GitHub (Campus-Connect-)', url: 'https://github.com/Laukikrathod2007/Campus-Connect-' },
+    ],
+  },
 ];
