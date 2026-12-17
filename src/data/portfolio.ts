@@ -268,4 +268,25 @@ export const EXPERIENCES: RichExperienceItem[] = [
     ],
     tech: ['Python', 'PyTorch', 'U-Net', 'NumPy', 'Pandas', 'OpenCV', 'Git'],
   },
+  {
+    id: 'iit-ropar',
+    role: 'AI/ML Intern',
+    organization: 'VLED Lab, IIT Ropar',
+    period: 'May 2026 – Aug 2026',
+    location: 'Remote',
+    summary: 'Built and shipped CertifyPro, a certificate automation platform used at real events.',
+    details: [
+      'Built CertifyPro end to end with Python and FastAPI, generating 500+ PDFs through batch processing and SMTP workflows.',
+      'Cut manual certificate work by 95% for real college events.',
+      'Designed 3 SQLAlchemy models with Pydantic validation, Pandas CSV bulk import, and retry and error handling.',
+      'Deployed on Render and iterated on the design through regular mentor reviews.',
+    ],
+    richDetails: [
+      { lead: 'Built CertifyPro end to end with Python and FastAPI, generating ', emphasis: '500+ PDFs', tail: ' through batch processing and SMTP workflows.' },
+      { lead: 'Cut manual certificate work by ', emphasis: '95%', tail: ' for real college events.' },
+      { lead: 'Designed ', emphasis: '3 SQLAlchemy models', tail: ' with Pydantic validation, Pandas CSV bulk import, and retry and error handling.' },
+      { lead: 'Deployed on ', emphasis: 'Render', tail: ' and iterated on the design through regular mentor reviews.' },
+    ],
+    tech: ['Python', 'FastAPI', 'Pandas', 'SQLAlchemy', 'Pydantic', 'SMTP', 'Render', 'Git'],
+  },
 ];
