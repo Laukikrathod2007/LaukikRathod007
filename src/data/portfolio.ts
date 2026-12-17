@@ -425,4 +425,60 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['FastAPI', 'SQLAlchemy', 'pandas', 'Render'],
     links: [{ label: 'GitHub (CertifyPro)', url: 'https://github.com/Laukikrathod2007/CertifyPro' }],
   },
+  {
+    id: 'drillwise',
+    title: 'DrillWise',
+    role: 'Team Midnight Ciphers',
+    context: 'Smart India Hackathon 2026 · PS 26121, Oil India',
+    tier: 'flagship',
+    oneLiner: 'Offset-well memory for drilling engineers — live with exact source-page citations.',
+    description:
+      'Ranks nearby offset wells on 5 DORS factors, aligns geological intervals by formation, and backs every generated claim with an exact source report page citation across 14 ingested Equinor Volve documents.',
+    categories: ['ai-systems', 'hackathons'],
+    diagramType: 'drillwise',
+    screenshots: [
+      {
+        src: '/projects/drillwise-story.webp',
+        alt: 'DrillWise 3D story over Upper Assam terrain ranking offset wells by DORS relevance',
+        caption: '3D story · offset wells ranked by relevance',
+        position: 'left center',
+      },
+      {
+        src: '/projects/drillwise-command-center.webp',
+        alt: 'DrillWise NWIS Command Center showing well 15/9-F-12 with a moderate stuck-pipe risk directive and 4-pillar confidence scores',
+        caption: 'Command Center · live well 15/9-F-12',
+        position: 'left top',
+      },
+    ],
+    highlights: [
+      'Ranks nearby wells on 5 factors (DORS) and aligns intervals by geological formation.',
+      'Every claim cites its exact source report page across 14 real Equinor Volve documents.',
+      'Includes 15 cockpit pages and a 74-second real-time 3D subsurface story.',
+    ],
+    knownLimits:
+      'The drilling events are a synthetic test set, and the rig telemetry is simulated.',
+    benchmarks: [
+      { label: 'Cockpit Pages', value: '15' },
+      { label: 'Volve Docs Ingested', value: '14' },
+      { label: '3D Story Runtime', value: '74 s' },
+    ],
+    stack: [
+      'React',
+      'TypeScript',
+      'three.js',
+      'Cesium',
+      'Leaflet',
+      'FastAPI',
+      'scikit-learn',
+      'XGBoost',
+      'PostGIS',
+      'pgvector',
+      'Gemini',
+    ],
+    links: [
+      { label: 'Live App (/app)', url: 'https://drillwise-three.vercel.app/app' },
+      { label: 'Docs (/docs)', url: 'https://drillwise-three.vercel.app/docs' },
+      { label: 'GitHub (SIH_121)', url: 'https://github.com/Laukikrathod2007/SIH_121' },
+    ],
+  },
 ];
