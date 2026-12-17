@@ -343,4 +343,21 @@ export const EXPERIENCES: RichExperienceItem[] = [
     ],
     tech: ['Git', 'GitHub', 'Open source workflows', 'PR review'],
   },
+  {
+    id: 'gssoc-25',
+    role: 'Open Source Contributor',
+    organization: 'GirlScript Summer of Code (GSSoC \'25)',
+    period: 'Aug 2025 – Oct 2025',
+    location: 'Remote',
+    summary: 'GSSoC \'25 contributor.',
+    details: [
+      'Selected as a GSSoC \'25 contributor in a global cohort of student developers.',
+      'Collaborated on open-source repositories under mentorship, following PR and review workflows.',
+    ],
+    richDetails: [
+      { lead: 'Selected as a ', emphasis: 'GSSoC \'25 contributor', tail: ' in a global cohort of student developers.' },
+      { lead: 'Collaborated on open-source repositories under mentorship, following ', emphasis: 'PR and review workflows', tail: '.' },
+    ],
+    tech: ['Git', 'GitHub', 'Open source collaboration'],
+  },
 ];
