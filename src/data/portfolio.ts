@@ -140,3 +140,26 @@ export const PROFILE = {
     resume: '/Laukik-Rathod-Resume.pdf',
   },
 } as const;
+
+export const KEY_PROOF_METRICS = [
+  { label: 'National hackathon & coding contest wins', value: '8+ National' },
+  { label: '’25 Super Contributor · open source', value: 'Hacktoberfest' },
+  { label: 'ICPC India Prelims · Asia West onsite qualifier', value: 'Rank 175' },
+  { label: 'DSA problems solved across 4 judges', value: '750+' },
+] as const;
+
+export const STREET_STRIP_ITEMS = [
+  'PUNE, INDIA',
+  'ラウキック',
+  'DRILLWISE · LIVE AT /APP & /DOCS',
+  'PAYKAVACH · ≤ 15 MS DETERMINISTIC POLICY GATE',
+  'INBOXIQ · 0.0% IMPORTANT MAIL HIDDEN',
+  'CERTIFYPRO · IIT ROPAR 95% EFFORT SAVED',
+  'ICPC ASIA WEST · RANK 175',
+] as const;
+
+// Only standalone honors live here now — ones with no Experience or Project card
+// of their own (competition results, not roles or shipped builds). IIT Ropar,
+// Infosys Springboard, SIH/DrillWise and NVIDIA 6G were removed because they
+// duplicate EXPERIENCES and/or PROJECTS entries almost word-for-word; see
+// ARCHIVED_TOP_HIGHLIGHTS below to restore them.
