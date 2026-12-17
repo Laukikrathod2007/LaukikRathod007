@@ -897,3 +897,71 @@ export const CURRENT_RESEARCH: ResearchItem[] = [
     artifact: 'Focused error taxonomy on names, numbers, and dates.',
   },
 ];
+
+export const ACHIEVEMENTS: AchievementItem[] = [
+  {
+    title: 'Data Axle National AI/ML Hackathon (LogicLoop 2026)',
+    category: 'Winner',
+    detail: '1st place among national engineering teams in the coding and build competition.',
+  },
+  {
+    title: 'ICPC Asia West 2026',
+    category: 'Winner',
+    detail: 'Rank 1 in college; India Prelims Rank 175 and qualified for the Asia West onsite regional.',
+  },
+  {
+    title: 'DCN Hackathon',
+    category: 'Winner',
+    detail: '1st place.',
+  },
+  {
+    title: 'Abhudaya',
+    category: 'Winner',
+    detail: '1st place in the coding competition.',
+  },
+  {
+    title: 'Model X',
+    category: 'Winner',
+    detail: 'Won the Model X competition as a solo entrant.',
+  },
+  {
+    title: 'SDG Poster Making Competition',
+    category: 'Winner',
+    detail: 'Won the SDG poster making competition as a solo entrant.',
+  },
+  {
+    title: 'Tech Manthan',
+    category: 'Winner',
+    detail: '2nd runner-up.',
+  },
+  {
+    title: 'Hacktoberfest 2025',
+    category: 'Winner',
+    detail: 'Recognized as a Super Contributor, then selected as Campus Lead for Open Source Connect 2026.',
+  },
+  {
+    title: 'Kurukshetra 2.0',
+    category: 'Podium & Qualifier',
+    detail: 'Finalist.',
+  },
+  {
+    title: 'OpenAI Buildathon',
+    category: 'Podium & Qualifier',
+    detail: 'Qualified for the regional round.',
+  },
+  {
+    title: 'Smart India Hackathon 2026',
+    category: 'Podium & Qualifier',
+    detail: 'Cleared the institute round for two problem statements: PS 26121 (Oil India) and PS 26054 (DRDO).',
+  },
+  {
+    title: 'NVIDIA 6G Program',
+    category: 'Open Source & Selection',
+    detail: 'Approved for the NVIDIA 6G Developer Program on AI-native wireless systems and GPU-accelerated workflows.',
+  },
+  {
+    title: 'Techneeti (18–19 Aug 2025)',
+    category: 'First Hackathon',
+    detail: 'Top 10 teams at my first-ever hackathon.',
+  },
+];
