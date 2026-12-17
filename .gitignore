@@ -13,3 +13,6 @@ ProjectGlimpse/
 /*.jpg
 /codolio.webp
 /google fde.pdf
+
+# Local AI tool artifacts
+.aistudio/
