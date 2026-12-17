@@ -999,3 +999,96 @@ export const SKILL_GROUPS = [
     items: ['Docker', 'Render', 'Vercel'],
   },
 ] as const;
+
+export const COMPETITIVE_PROGRAMMING = {
+  totalSolved: '750+',
+  leetcodeSolved: '350+',
+  otherJudgesSolved: '150+',
+  platforms: ['LeetCode', 'Codeforces', 'CodeChef', 'AtCoder'],
+  icpcTeam: 'Team Midnight Ciphers',
+  icpcRank: '175',
+  icpcContext: 'ICPC India Prelims · Asia West 2026 Onsite Qualifier',
+} as const;
+
+export interface JudgeProfileTab {
+  id: 'overview' | 'leetcode' | 'codeforces' | 'codechef' | 'atcoder';
+  label: string;
+  shortCode: string;
+  accentColor: string;
+  headlineMetric: { label: string; value: string };
+  metrics: readonly { label: string; value: string }[];
+  note: string;
+}
+
+export const CP_JUDGE_PROFILES: JudgeProfileTab[] = [
+  {
+    id: 'overview',
+    label: 'All 4 Judges',
+    shortCode: 'ALL',
+    accentColor: '#E82C20',
+    headlineMetric: { label: 'Verified Problems Solved', value: '750+' },
+    metrics: [
+      { label: 'Verified Total', value: '750+' },
+      { label: 'LeetCode Share', value: '350+' },
+      { label: 'ICPC India Prelims', value: 'Rank 175' },
+      { label: 'ICPC Team', value: 'Midnight Ciphers' },
+    ],
+    note: 'Daily DSA started in 2025 after switching from pre-med with zero coding background. Aggregated via Codolio (Legend007).',
+  },
+  {
+    id: 'leetcode',
+    label: 'LeetCode',
+    shortCode: 'LC',
+    accentColor: '#E82C20',
+    headlineMetric: { label: 'LeetCode Solved', value: '350+' },
+    metrics: [
+      { label: 'Solved on LeetCode', value: '350+' },
+      { label: 'Total Tracked Share', value: '~70%' },
+      { label: 'Core Focus', value: 'DP & Graphs' },
+      { label: 'Cadence', value: 'Daily since 2025' },
+    ],
+    note: 'Primary daily training ground for trees, graphs, sliding window, and dynamic programming discipline.',
+  },
+  {
+    id: 'codeforces',
+    label: 'Codeforces',
+    shortCode: 'CF',
+    accentColor: '#0E0E0F',
+    headlineMetric: { label: 'ICPC Preparation', value: 'Rank 175' },
+    metrics: [
+      { label: 'Asia West Qualifier', value: 'Onsite 2026' },
+      { label: 'India Prelims', value: 'Rank 175' },
+      { label: 'Primary Language', value: 'C++ / STL' },
+      { label: 'Team Squad', value: 'Midnight Ciphers' },
+    ],
+    note: 'Timed virtual contests and ICPC team problem-splitting drills.',
+  },
+  {
+    id: 'codechef',
+    label: 'CodeChef',
+    shortCode: 'CC',
+    accentColor: '#525256',
+    headlineMetric: { label: 'Multi-Judge Ledger', value: 'Active' },
+    metrics: [
+      { label: 'Combined CF/CC/AC', value: '150+' },
+      { label: 'Contest Format', value: 'Timed Contests' },
+      { label: 'Focus Areas', value: 'Math & Greedy' },
+      { label: 'Profile Sync', value: 'Codolio' },
+    ],
+    note: 'Rapid debugging under short contest clocks alongside constructive math and prefix-sum practice.',
+  },
+  {
+    id: 'atcoder',
+    label: 'AtCoder',
+    shortCode: 'AC',
+    accentColor: '#8E8E93',
+    headlineMetric: { label: 'Build & Code Win', value: 'LogicLoop #1' },
+    metrics: [
+      { label: 'Combined CF/CC/AC', value: '150+' },
+      { label: 'LogicLoop 2026', value: '1st Place' },
+      { label: 'Focus Areas', value: 'Clean State DP' },
+      { label: 'Profile Sync', value: 'Codolio' },
+    ],
+    note: 'Clean mathematical problem decomposition before touching the keyboard — carried directly into system architecture.',
+  },
+];
