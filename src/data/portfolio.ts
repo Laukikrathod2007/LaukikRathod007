@@ -88,3 +88,55 @@ export interface AchievementItem {
   category: 'Winner' | 'Podium & Qualifier' | 'Open Source & Selection' | 'First Hackathon';
   detail: string;
 }
+
+export const PROFILE = {
+  fullName: 'Laukik Kishor Rathod',
+  displayName: 'Laukik Rathod',
+  initials: 'LR',
+  katakana: 'ラウキック',
+  tagline: 'AI Engineer · Full-Stack Developer · Freelancer',
+  oneLiner: 'I build AI systems that ship, and I publish where they break.',
+  bio: 'AI engineer from Pune and B.Tech IT student at JSPM RSCOE. I build multilingual RAG, agent workflows and full-stack AI apps, and I take on freelance projects.',
+  aboutParagraphs: [
+    'I planned to become a doctor and started B.Tech IT in Aug 2024 not knowing what a variable was. Daily DSA practice across four competitive judges taught me to break a problem down before touching the keyboard.',
+    'I taught myself one build at a time, and now I build multilingual RAG, agent workflows and audit tooling, and publish their limits along with the results.',
+  ],
+  location: 'Pune, India',
+  locationNote: 'Pune is home, where it all started.',
+  education: {
+    degree: 'B.Tech in Information Technology',
+    institution: 'JSPM Rajarshi Shahu College of Engineering (JSPM RSCOE)',
+    gradYear: 'Class of 2028',
+    cgpa: '8.58',
+    period: 'Aug 2024 – May 2028',
+    coursework: [
+      'Data Structures',
+      'Algorithms',
+      'Database Management Systems',
+      'Operating Systems',
+      'Computer Networks',
+      'Object-Oriented Programming',
+    ],
+  },
+  availability:
+    'Open to full-time AI/ML roles, internships and freelance projects. Remote or on-site.',
+  links: {
+    email: 'rathodlaukik184@gmail.com',
+    github: 'https://github.com/Laukikrathod2007',
+    githubHandle: 'github.com/Laukikrathod2007',
+    linkedin: 'https://www.linkedin.com/in/laukik-rathod-182337311',
+    linkedinNote: '6,500+ followers · 37K top post impressions',
+    codolio: 'https://codolio.com/profile/Legend007',
+    codolioHandle: 'codolio.com/profile/Legend007',
+    huggingface: 'https://huggingface.co/Laukik007',
+    huggingfaceHandle: 'Laukik007',
+    googleDev: 'https://g.dev/laukikrathod007',
+    googleDevHandle: 'g.dev/laukikrathod007',
+    medium: 'https://medium.com/@Laukik_Rathod',
+    mediumHandle: '@Laukik_Rathod',
+    x: 'https://x.com/RathodLaukikoo7',
+    xHandle: '@RathodLaukikoo7',
+    /** Public resume URL (PDF or Drive link). */
+    resume: '/Laukik-Rathod-Resume.pdf',
+  },
+} as const;
