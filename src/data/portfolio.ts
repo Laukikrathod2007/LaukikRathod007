@@ -1092,3 +1092,11 @@ export const CP_JUDGE_PROFILES: JudgeProfileTab[] = [
     note: 'Clean mathematical problem decomposition before touching the keyboard — carried directly into system architecture.',
   },
 ];
+
+export const STORY_MILESTONES = [
+  { date: 'Pre-Aug 2024', label: 'Pre-Med Plan', detail: 'Originally planned to become a doctor.' },
+  { date: 'Aug 2024', label: 'Day Zero', detail: 'Joined B.Tech IT not knowing what a variable was.' },
+  { date: '2025', label: 'Daily DSA', detail: '750+ problems across 4 judges + Hacktoberfest Super Contributor.' },
+  { date: '2026', label: 'Lead & Ship', detail: 'IIT Ropar VLED Lab, 8+ wins, SIH DrillWise, ICPC Rank 175.' },
+  { date: 'Next', label: 'Wherever Hard Problems Are', detail: 'Remote or on-site globally — Tokyo would be a bonus.' },
+] as const;
