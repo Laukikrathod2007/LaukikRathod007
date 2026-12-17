@@ -965,3 +965,37 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     detail: 'Top 10 teams at my first-ever hackathon.',
   },
 ];
+
+export const SKILL_GROUPS = [
+  {
+    category: 'Languages',
+    items: ['Python', 'TypeScript', 'C++'],
+  },
+  {
+    category: 'AI & ML',
+    items: [
+      'LangGraph',
+      'LangChain',
+      'PyTorch',
+      'scikit-learn',
+      'LightGBM',
+      'XGBoost',
+      'Ollama',
+      'Qdrant',
+      'Whisper',
+      'Gemini',
+    ],
+  },
+  {
+    category: 'Backend',
+    items: ['FastAPI', 'PostgreSQL', 'Redis', 'SQLAlchemy'],
+  },
+  {
+    category: 'Frontend',
+    items: ['React', 'Next.js', 'three.js'],
+  },
+  {
+    category: 'DevOps',
+    items: ['Docker', 'Render', 'Vercel'],
+  },
+] as const;
