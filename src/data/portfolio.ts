@@ -845,3 +845,21 @@ export const PROJECTS: ProjectItem[] = [
     ],
   },
 ];
+
+export const OTHER_BUILDS = [
+  {
+    title: 'WhatsApp AI Agent',
+    detail: 'Conversational WhatsApp automation pipeline.',
+    stack: 'Twilio · Gemini · Whisper',
+  },
+  {
+    title: 'FedNeMo',
+    detail: 'Federated LoRA fine-tuning on medical text, built with Aayush Deshpande.',
+    stack: 'Federated Learning · LoRA · Medical NLP',
+  },
+  {
+    title: 'Coronary Segmentation',
+    detail: 'U-Net in PyTorch isolating coronary arteries and detecting stenosis for Infosys Springboard.',
+    stack: 'PyTorch · U-Net · Medical Imaging',
+  },
+] as const;
