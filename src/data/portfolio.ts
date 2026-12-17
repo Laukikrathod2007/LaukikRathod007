@@ -715,4 +715,49 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['React', 'TypeScript', 'FastAPI', 'Python', 'Ed25519', 'SHA-256', 'Merkle Root', 'Rényi DP'],
     links: [],
   },
+  {
+    id: 'smartresource',
+    title: 'SmartResource',
+    role: 'Solo',
+    context: 'Disaster Response Triage & Dispatch',
+    tier: 'more',
+    oneLiner: '6-step triage across web, WhatsApp & voice with automatic volunteer hand-over.',
+    description:
+      'Multi-channel disaster intake and volunteer dispatch platform. Incoming requests across web, WhatsApp, and voice enter a 6-step pipeline that automatically hands over tasks when a volunteer does not answer.',
+    categories: ['ai-systems', 'solo'],
+    diagramType: 'smartresource',
+    screenshots: [
+      {
+        src: '/projects/smartresource-landing.webp',
+        alt: 'SmartResource landing page with a living 3D architecture tree of the triage and dispatch pipeline',
+        caption: 'Landing · living 3D architecture tree',
+        position: 'left top',
+      },
+      {
+        src: '/projects/smartresource-map.webp',
+        alt: 'SmartResource console Map View plotting a critical community need and seven field volunteers across Mumbai',
+        caption: 'Console · Map View with volunteers',
+        position: 'left top',
+      },
+    ],
+    knownLimits:
+      'Pilot currently in preparation with a partner NGO; real field emergency dispatch traffic has not yet run live.',
+    highlights: [
+      'Ingests requests from web, WhatsApp, and voice through a 6-step pipeline.',
+      'Automatic escalation and hand-over when an assigned volunteer is unresponsive.',
+      'Pilot currently being prepared with a partner NGO.',
+    ],
+    benchmarks: [
+      { label: 'Triage Pipeline', value: '6 Steps' },
+      { label: 'Channels', value: '3' },
+      { label: 'Status', value: 'NGO Pilot Prep' },
+    ],
+    stack: ['React', 'Node.js', 'Express', 'WebSocket', 'Firebase', 'Gemini', 'Twilio', 'Docker'],
+    links: [
+      {
+        label: 'GitHub (Smart_Resource_Allocation)',
+        url: 'https://github.com/Laukikrathod2007/Smart_Resource_Allocation',
+      },
+    ],
+  },
 ];
