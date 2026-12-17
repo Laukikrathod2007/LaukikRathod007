@@ -36,3 +36,14 @@ export function getYouTubeId(input: string | undefined | null): string | null {
 export function getYouTubeWatchUrl(id: string): string {
   return `https://www.youtube.com/watch?v=${id}`;
 }
+
+const LOCAL_VIDEO = /^\/projects\/videos\/[\w-]+\.mp4$/;
+/**
+ * Returns the path for a self-hosted demo video under /public/projects/videos,
+ * or null. Only this exact shape is accepted, so nothing else reaches <video src>.
+ */
+export function getLocalVideoSrc(input: string | undefined | null): string | null {
+  if (!input) return null;
+  const value = input.trim();
+  return LOCAL_VIDEO.test(value) ? value : null;
+}
