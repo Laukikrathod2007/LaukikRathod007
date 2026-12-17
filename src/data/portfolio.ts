@@ -248,4 +248,24 @@ export const EXPERIENCES: RichExperienceItem[] = [
     ],
     tech: ['Python', 'n8n', 'FastAPI', 'Gemini / OpenAI APIs', 'LangGraph', 'Supabase', 'WhatsApp API', 'Docker'],
   },
+  {
+    id: 'infosys-springboard',
+    role: 'AI Intern',
+    organization: 'Infosys Springboard',
+    period: 'Aug 2026 – Present',
+    location: 'Remote · India',
+    isCurrent: true,
+    summary: 'Mentor-led virtual internship on the AI track.',
+    details: [
+      'Selected for a mentor-led virtual internship covering ML fundamentals, deep learning and data preprocessing.',
+      'Developing a U-Net / PyTorch segmentation pipeline that isolates coronary arteries and detects stenosis (group project).',
+      'Completing structured Python and ML assignments and documenting model evaluation and preprocessing workflows.',
+    ],
+    richDetails: [
+      { lead: 'Selected for a ', emphasis: 'mentor-led virtual internship', tail: ' covering ML fundamentals, deep learning and data preprocessing.' },
+      { lead: 'Developing a ', emphasis: 'U-Net / PyTorch segmentation pipeline', tail: ' that isolates coronary arteries and detects stenosis (group project).' },
+      { lead: 'Completing structured Python and ML assignments and ', emphasis: 'documenting model evaluation', tail: ' and preprocessing workflows.' },
+    ],
+    tech: ['Python', 'PyTorch', 'U-Net', 'NumPy', 'Pandas', 'OpenCV', 'Git'],
+  },
 ];
