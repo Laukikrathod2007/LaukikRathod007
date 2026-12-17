@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Raw source media (originals; web-ready copies live in public/)
+ProjectGlimpse/
+/*.jpeg
+/*.jpg
+/codolio.webp
+/google fde.pdf
