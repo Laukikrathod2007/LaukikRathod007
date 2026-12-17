@@ -863,3 +863,9 @@ export const OTHER_BUILDS = [
     stack: 'PyTorch · U-Net · Medical Imaging',
   },
 ] as const;
+
+export const HOW_I_WORK_PRINCIPLES = [
+  'Start with a baseline, then go find where it breaks.',
+  'Never let the LLM make the final call; a deterministic layer decides.',
+  'Publish the known limits next to the results.',
+] as const;
