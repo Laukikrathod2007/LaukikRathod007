@@ -326,4 +326,21 @@ export const EXPERIENCES: RichExperienceItem[] = [
     ],
     tech: ['Google Gemini', 'Google AI Studio', 'Prompt engineering', 'GenAI APIs'],
   },
+  {
+    id: 'osc-lead',
+    role: 'Campus Lead',
+    organization: 'Open Source Connect (OSCG) 2026',
+    period: 'Dec 2025 – Jul 2026',
+    location: 'Remote · Pune District',
+    summary: 'Led campus open-source initiatives for the OSCG 2026 term.',
+    details: [
+      'Led campus open-source initiatives for the official OSCG 2026 term.',
+      'Guided student contributors through Git and GitHub contribution workflows, from first issue to pull request.',
+    ],
+    richDetails: [
+      { lead: 'Led campus open-source initiatives for ', emphasis: 'the official OSCG 2026 term', tail: '.' },
+      { lead: 'Guided student contributors through ', emphasis: 'Git and GitHub contribution workflows', tail: ', from first issue to pull request.' },
+    ],
+    tech: ['Git', 'GitHub', 'Open source workflows', 'PR review'],
+  },
 ];
