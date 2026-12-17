@@ -307,4 +307,23 @@ export const EXPERIENCES: RichExperienceItem[] = [
     ],
     tech: ['NVIDIA Sionna', 'AI Aerial', 'Python', 'PyTorch'],
   },
+  {
+    id: 'gemini-ambassador',
+    role: 'Gemini Student Ambassador',
+    organization: 'Google Student Ambassadors India',
+    period: 'May 2026 – Dec 2026',
+    location: 'Remote · India',
+    summary: 'Google Gemini Student Ambassador, 2026 cohort.',
+    details: [
+      'Selected for the 2026 Gemini Student Ambassador cohort through a multi-stage evaluation.',
+      'Ran 5+ workshops for 100+ students on Gemini and practical GenAI.',
+      'Covered prompt engineering, Gemini tooling and AI workflows for everyday student use cases.',
+    ],
+    richDetails: [
+      { lead: 'Selected for the ', emphasis: '2026 Gemini Student Ambassador cohort', tail: ' through a multi-stage evaluation.' },
+      { lead: 'Ran ', emphasis: '5+ workshops for 100+ students', tail: ' on Gemini and practical GenAI.' },
+      { lead: 'Covered ', emphasis: 'prompt engineering, Gemini tooling and AI workflows', tail: ' for everyday student use cases.' },
+    ],
+    tech: ['Google Gemini', 'Google AI Studio', 'Prompt engineering', 'GenAI APIs'],
+  },
 ];
