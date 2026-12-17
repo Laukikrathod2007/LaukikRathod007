@@ -1100,3 +1100,89 @@ export const STORY_MILESTONES = [
   { date: '2026', label: 'Lead & Ship', detail: 'IIT Ropar VLED Lab, 8+ wins, SIH DrillWise, ICPC Rank 175.' },
   { date: 'Next', label: 'Wherever Hard Problems Are', detail: 'Remote or on-site globally — Tokyo would be a bonus.' },
 ] as const;
+
+export type PersonalCategory = 'all' | 'music' | 'sports' | 'mindset' | 'travel';
+
+export interface PersonalSpaceCard {
+  id: string;
+  index: string;
+  category: Exclude<PersonalCategory, 'all'>;
+  area: string;
+  eyebrow: string;
+  headline: string;
+  detail: string;
+  tags: readonly string[];
+}
+
+export const PERSONAL_SPACE_CARDS: PersonalSpaceCard[] = [
+  {
+    id: 'music-guitar',
+    index: '01',
+    category: 'music',
+    area: 'Music',
+    eyebrow: 'Acoustic · Vocals',
+    headline: 'Guitar & Singing',
+    detail: 'When tests are green and the terminal closes, I pick up my guitar and sing to reset my ear and rhythm.',
+    tags: ['Guitar', 'Vocals', 'Unplugged'],
+  },
+  {
+    id: 'sports-telemetry',
+    index: '02',
+    category: 'sports',
+    area: 'Football & Motorsport',
+    eyebrow: 'Pitch · Track',
+    headline: 'Real Madrid, F1 & MotoGP',
+    detail:
+      'Relentless competitive edge from Cristiano Ronaldo and Real Madrid, paired with precision apex craft from Max Verstappen (Red Bull) in Formula 1 and Marc Márquez in MotoGP.',
+    tags: ['CR7 · Real Madrid', 'Verstappen · Red Bull', 'Marc Márquez'],
+  },
+  {
+    id: 'mindset-anime',
+    index: '03',
+    category: 'mindset',
+    area: 'Craft & Mindset',
+    eyebrow: 'Zero Code · Iteration',
+    headline: 'Black Clover & Blue Lock',
+    detail:
+      'Black Clover hits close because Asta started with zero magic — just like joining B.Tech IT in Aug 2024 with zero code. Blue Lock matches how I approach builds: improve every single match.',
+    tags: ['Black Clover', 'Blue Lock', 'Day-Zero Grit'],
+  },
+  {
+    id: 'travel-nihongo',
+    index: '04',
+    category: 'travel',
+    area: 'Travel & 日本語',
+    eyebrow: 'Goa · Konkan · Tokyo',
+    headline: 'History, Coastlines & Japanese',
+    detail:
+      'Goa, the Konkan coast, and Lonavala are favorites around Pune — Tokyo is next. I love deep history, I am learning Japanese for the culture and philosophy of craft, and I write candid build notes on LinkedIn.',
+    tags: ['Goa & Konkan', 'Lonavala', 'Target: Tokyo', '日本語'],
+  },
+];
+
+export const NIHONGO_NOTES = [
+  { jp: 'ラウキック', romaji: 'Raukikku', meaning: 'Laukik — my name written in Japanese katakana' },
+  { jp: '一歩一歩', romaji: 'Ippo ippo', meaning: 'Step by step — how I went from zero variables to shipping AI' },
+  { jp: '職人', romaji: 'Shokunin', meaning: 'Craftsperson — mastering tools and publishing honest limits' },
+] as const;
+
+export const PERSONAL_SIDE = [
+  {
+    area: 'Music',
+    detail: 'I play guitar and sing.',
+  },
+  {
+    area: 'Football & Motorsport',
+    detail: 'Cristiano Ronaldo and Real Madrid. F1 (Max Verstappen & Red Bull) and MotoGP (Marc Márquez).',
+  },
+  {
+    area: 'Craft & Mindset',
+    detail:
+      'Black Clover (starting with no magic, like starting with zero code) and Blue Lock (getting better every match).',
+  },
+  {
+    area: 'Travel & Language',
+    detail:
+      'Goa, Konkan, and Lonavala — Tokyo is next. I love history, I am learning Japanese for the culture and idea of craft, and I write on LinkedIn about what I build and what broke.',
+  },
+] as const;
