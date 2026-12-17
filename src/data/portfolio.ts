@@ -163,3 +163,53 @@ export const STREET_STRIP_ITEMS = [
 // Infosys Springboard, SIH/DrillWise and NVIDIA 6G were removed because they
 // duplicate EXPERIENCES and/or PROJECTS entries almost word-for-word; see
 // ARCHIVED_TOP_HIGHLIGHTS below to restore them.
+export const TOP_HIGHLIGHTS: TopHighlightItem[] = [
+  {
+    id: 'hl-data-axle',
+    title: 'Winner, Data Axle National AI/ML Hackathon',
+    organization: 'Data Axle',
+    period: '1st Place',
+    detail: '1st place among national engineering teams.',
+  },
+  {
+    id: 'hl-icpc',
+    title: 'ICPC Asia West 2026 Onsite Qualifier',
+    organization: 'ICPC Asia West',
+    period: 'Rank 175',
+    detail: 'India Prelims Rank 175; qualified for the Asia West onsite regional.',
+  },
+];
+
+// ARCHIVED — these duplicated EXPERIENCES (iit-ropar, infosys-springboard, nvidia-6g)
+// and the DrillWise PROJECTS card almost verbatim. To restore any of them, move the
+// entry back into TOP_HIGHLIGHTS above.
+export const ARCHIVED_TOP_HIGHLIGHTS: TopHighlightItem[] = [
+  {
+    id: 'hl-iitropar',
+    title: 'AI/ML Intern, VLED Lab, IIT Ropar',
+    organization: 'VLED Lab, IIT Ropar',
+    period: 'May–Aug 2026',
+    detail: 'Built and shipped CertifyPro end to end on Render, issuing 500+ certificates with retries and cutting manual effort by 95%.',
+  },
+  {
+    id: 'hl-infosys',
+    title: 'AI Intern, Infosys Springboard',
+    organization: 'Infosys Springboard',
+    period: 'Aug 2026–Present',
+    detail: 'Building a U-Net semantic segmentation model in PyTorch to isolate coronary arteries and detect stenosis.',
+  },
+  {
+    id: 'hl-sih',
+    title: 'Smart India Hackathon 2026 · DrillWise',
+    organization: 'Oil India · PS 26121',
+    period: '2026',
+    detail: 'Cleared the institute round with DrillWise, an offset-well memory cockpit for Oil India.',
+  },
+  {
+    id: 'hl-nvidia',
+    title: 'Selected for NVIDIA 6G Program',
+    organization: 'NVIDIA',
+    period: '2026',
+    detail: 'Selected for the NVIDIA 6G Program on AI-native wireless systems and GPU-accelerated workflows.',
+  },
+];
