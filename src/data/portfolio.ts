@@ -819,4 +819,29 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'GitHub (Campus-Connect-)', url: 'https://github.com/Laukikrathod2007/Campus-Connect-' },
     ],
   },
+  {
+    id: 'byherside',
+    title: 'ByHerSide',
+    role: 'Builder',
+    context: "IEEE Ideathon 2026 · Women's Safety Track",
+    tier: 'archive',
+    oneLiner:
+      'Sensor-based passive distress detection with tamper-evident evidence capture and default privacy protection.',
+    description:
+      '"Accountability in seconds. Privacy by default." Sensor-based passive distress detection built with Vite and TypeScript (MIT License) for the IEEE Ideathon 2026 Women\'s Safety Track, combining tamper-evident evidence capture with default privacy protection.',
+    categories: ['ai-systems'],
+    diagramType: 'byherside',
+    knownLimits:
+      'Built for the IEEE Ideathon 2026 Women\'s Safety Track; dedicated evaluation benchmarks and field-scale validation are not yet published.',
+    highlights: [
+      'Sensor-based passive distress detection for the IEEE Ideathon 2026 Women\'s Safety Track.',
+      'Tamper-evident evidence capture for rapid accountability.',
+      'Privacy by default — "Accountability in seconds. Privacy by default." (MIT License).',
+    ],
+    stack: ['Vite', 'TypeScript', 'MIT License'],
+    links: [
+      { label: 'Live Demo', url: 'https://byherside.vercel.app/' },
+      { label: 'GitHub (ByHerSide)', url: 'https://github.com/Laukikrathod2007/ByHerSide' },
+    ],
+  },
 ];
