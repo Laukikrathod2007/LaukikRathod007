@@ -1,0 +1,437 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-jp: "Noto Serif JP", serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: clip;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-jp {
+    font-family: var(--font-jp);
+  }
+}
+
+.paper-grid {
+  background-size: 64px 64px;
+  background-image:
+    linear-gradient(to right, rgba(14, 14, 15, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 14, 15, 0.045) 1px, transparent 1px);
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 18%, #000 45%, transparent 100%);
+}
+
+.dark .paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(237, 237, 234, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(237, 237, 234, 0.04) 1px, transparent 1px);
+}
+
+/*
+ * Light mode: one quiet grid across the whole page (same 64px cell and
+ * near-invisible lines as dark mode). Sections and the footer go transparent
+ * so it runs through them; the per-section .paper-grid overlays are hidden to
+ * avoid doubled lines. Unlayered on purpose so these win over Tailwind
+ * utilities. Dark mode is untouched.
+ */
+html:not(.dark) .page-grid {
+  background-color: #f1f1ed;
+  background-image:
+    linear-gradient(to right, rgba(14, 14, 15, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 14, 15, 0.032) 1px, transparent 1px);
+  background-size: 64px 64px;
+  background-position: -1px -1px;
+}
+
+html:not(.dark) .page-grid main > section,
+html:not(.dark) .page-grid > footer {
+  background-color: transparent;
+}
+
+html:not(.dark) .page-grid .paper-grid {
+  display: none;
+}
+
+/*
+ * Soft surfaces (light mode), mirroring dark mode: cards sit one step lighter
+ * than the page with a hairline border and a barely-there shadow. Border
+ * colours are left to the Tailwind classes so hover states keep working.
+ */
+/*
+ * Sharp light mode: crisp hairline borders and tight, low-blur shadows,
+ * so edges read clearly instead of melting into the page.
+ * :not(:hover) leaves the red hover borders from Tailwind in charge.
+ */
+html:not(.dark) .soft-card {
+  background-color: #fcfcfa;
+  box-shadow:
+    0 1px 0 0 rgba(14, 14, 15, 0.06),
+    0 2px 6px -2px rgba(14, 14, 15, 0.08);
+}
+
+html:not(.dark) .soft-card:not(:hover),
+html:not(.dark) .soft-chip:not(:hover) {
+  border-color: rgba(14, 14, 15, 0.2);
+}
+
+html:not(.dark) .soft-card-hover {
+  transition:
+    translate 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+html:not(.dark) .soft-card-hover:hover {
+  box-shadow:
+    0 1px 0 0 rgba(14, 14, 15, 0.06),
+    0 10px 20px -12px rgba(14, 14, 15, 0.22);
+}
+
+html:not(.dark) .soft-chip {
+  background-color: #fcfcfa;
+  box-shadow: 0 1px 0 0 rgba(14, 14, 15, 0.08);
+}
+
+/* Section rail markers: short solid dash, long dashed accent line when active. */
+.section-rail-item {
+  transition: color 0.2s steps(2);
+}
+
+.section-rail-mark {
+  width: 14px;
+  height: 0;
+  border-top: 1.5px solid currentColor;
+  transition: width 0.2s steps(3);
+}
+
+.section-rail-item[data-active] .section-rail-mark {
+  width: 28px;
+  border-top-style: dashed;
+}
+
+/* Between 1360px and 1536px the margin only fits the dashes; labels show on hover/focus. */
+@media (max-width: 1535px) {
+  .section-rail-label {
+    opacity: 0;
+    transform: translateX(-4px);
+    padding: 1px 4px;
+    background: #f1f1ed;
+    transition: opacity 0.15s steps(2), transform 0.15s steps(2);
+  }
+
+  .dark .section-rail-label {
+    background: #000;
+  }
+
+  .section-rail-item:hover .section-rail-label,
+  .section-rail-item:focus-visible .section-rail-label {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/*
+ * Retro sunburst shown behind a project preview when the card has a demo video.
+ * Brand red, paper and ink rays; 60deg repeat divides 360 evenly, so no seam.
+ */
+@keyframes sunburst-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.sunburst {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 240%;
+  height: 240%;
+  transform: translate(-50%, -50%);
+  background: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    #e82c20 0deg 15deg,
+    #f4efe4 15deg 30deg,
+    #0e0e0f 30deg 45deg,
+    #f4efe4 45deg 60deg
+  );
+  animation: sunburst-spin 48s linear infinite;
+}
+
+/*
+ * Dark mode atmosphere (see DarkAtmosphere.tsx). One fixed layer sits behind the
+ * page, so sections, the footer and the page wrapper go transparent in dark mode.
+ * Unlayered on purpose so these win over Tailwind utilities. Light mode is untouched.
+ */
+/* Pure black base. Page-coloured dark surfaces (icon wells, chips) match it exactly. */
+html.dark body {
+  background-color: #000;
+}
+
+html.dark [class~="dark:bg-[#0E0E0F]"] {
+  background-color: #000;
+}
+
+/* Raised surfaces (contact card, popups, chips) sit a hair above black instead of mid-grey. */
+html.dark [class~="dark:bg-[#141416]"] {
+  background-color: #070708;
+}
+
+html.dark :is(
+    [class~="dark:bg-[#151518]"],
+    [class~="dark:bg-[#161618]"],
+    [class~="dark:bg-[#161619]"],
+    [class~="dark:bg-[#171719]"],
+    [class~="dark:bg-[#18181B]"]
+  ) {
+  background-color: #080809;
+}
+
+html.dark .page-grid {
+  background-color: transparent;
+}
+
+html.dark .page-grid main > section,
+html.dark .page-grid > footer {
+  background-color: transparent;
+}
+
+html.dark .page-grid .paper-grid {
+  display: none;
+}
+
+.atmo {
+  --spot: 0;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.atmo > * {
+  position: absolute;
+}
+
+/* A faint neutral lift at the very top; the rest stays pitch black. */
+.atmo-bloom {
+  inset: 0;
+  background: radial-gradient(70% 38% at 50% -10%, rgba(255, 255, 255, 0.045), transparent 70%);
+}
+
+.atmo-orb {
+  --orb: 255, 59, 47;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 32% 30%,
+    rgba(var(--orb), 0.17),
+    rgba(var(--orb), 0.06) 52%,
+    rgba(var(--orb), 0.018) 72%
+  );
+  box-shadow:
+    inset 0 0 0 1px rgba(var(--orb), 0.2),
+    0 0 160px rgba(var(--orb), 0.06);
+  animation: atmo-drift 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.atmo-orb-a {
+  --orb: 255, 59, 47;
+  width: 780px;
+  height: 780px;
+  right: -280px;
+  top: -340px;
+}
+
+.atmo-orb-b {
+  --orb: 20, 184, 166;
+  width: 640px;
+  height: 640px;
+  left: -240px;
+  bottom: -300px;
+  animation-duration: 40s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes atmo-drift {
+  to {
+    transform: translate3d(-28px, 22px, 0);
+  }
+}
+
+.atmo-grid {
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 15%, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 15%, transparent 75%);
+}
+
+/* Cursor spotlight: barely-there white grid lines around the pointer. */
+.atmo-spot {
+  inset: 0;
+  opacity: var(--spot);
+  transition: opacity 0.35s ease;
+  background: radial-gradient(
+    480px circle at var(--mx, 50%) var(--my, 30%),
+    rgba(255, 255, 255, 0.025),
+    transparent 70%
+  );
+}
+
+.atmo-spot::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(220px circle at var(--mx, 50%) var(--my, 30%), #000, transparent 72%);
+  mask-image: radial-gradient(220px circle at var(--mx, 50%) var(--my, 30%), #000, transparent 72%);
+}
+
+.atmo-vignette {
+  inset: 0;
+  background: radial-gradient(130% 100% at 50% 35%, transparent 52%, rgba(0, 0, 0, 0.75) 100%);
+}
+
+.atmo-grain {
+  inset: 0;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Dark surfaces: faintly lit glass over the atmosphere instead of flat grey. */
+html.dark .soft-card {
+  background-color: rgba(8, 8, 9, 0.78);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.055),
+    0 18px 40px -26px rgba(0, 0, 0, 0.95);
+}
+
+html.dark .soft-card:not(:hover) {
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+@keyframes street-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.street-track {
+  display: flex;
+  width: max-content;
+  animation: street-marquee 34s linear infinite;
+}
+
+.street-strip:hover .street-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .street-track {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.glass-shine-surface {
+  background: radial-gradient(
+    230px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.9),
+    rgba(255, 255, 255, 0.35) 38%,
+    rgba(232, 44, 32, 0.045) 60%,
+    transparent 76%
+  );
+}
+
+.dark .glass-shine-surface {
+  background: radial-gradient(
+    240px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.16),
+    rgba(255, 59, 47, 0.16) 42%,
+    transparent 74%
+  );
+}
+
+.glass-shine-border {
+  background: radial-gradient(
+    180px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(232, 44, 32, 0.55),
+    rgba(255, 255, 255, 0.85) 36%,
+    transparent 70%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  padding: 1px;
+}
+
+.dark .glass-shine-border {
+  background: radial-gradient(
+    190px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 59, 47, 0.65),
+    rgba(255, 255, 255, 0.35) 38%,
+    transparent 70%
+  );
+}
+
+
+@keyframes highlights-marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.highlights-track {
+  animation: highlights-marquee 28s linear infinite;
+}
+.highlights-track:hover {
+  animation-play-state: paused;
+}
