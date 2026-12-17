@@ -1250,3 +1250,63 @@ export const GLOBAL_COMMUNITIES = [
     url: 'https://www.ieee.org',
   },
 ] as const;
+
+export interface FieldNote {
+  id: string;
+  title: string;
+  date: string;
+  topic: string;
+  readTime: string;
+  summary: string;
+  paragraphs: readonly string[];
+  takeaway: string;
+}
+
+export const FIELD_NOTES: FieldNote[] = [
+  {
+    id: 'day-zero-to-icpc',
+    title: 'From Zero Variables in Aug 2024 to ICPC Rank 175',
+    date: '2026',
+    topic: 'Origin · DSA',
+    readTime: '3 min read',
+    summary:
+      'What happens when you drop a pre-med plan in August 2024 and treat fundamentals like daily match practice.',
+    paragraphs: [
+      'Before engineering, I planned to become a doctor. Walking into B.Tech IT in August 2024 without knowing what a variable was forced a simple rule: stop comparing timelines and log every rep honestly.',
+      'Instead of collecting tutorials, I tracked daily problems across LeetCode, Codeforces, CodeChef, and AtCoder — passing 750+ solved problems across 442 active days and qualifying for ICPC Asia West 2026 Onsite at Rank 175.',
+      'The biggest lesson carries straight into software: write down the invariant before writing code, keep your feedback loops tight, and never skip the post-contest upsolve.',
+    ],
+    takeaway: 'Consistency beats early head starts when every failure becomes a logged rep.',
+  },
+  {
+    id: 'zero-llm-authority',
+    title: 'Why 0% LLM Authority Makes PayKavach Safer',
+    date: '2026',
+    topic: 'Safety · Systems',
+    readTime: '4 min read',
+    summary:
+      'In real-time UPI fraud screening, letting a language model veto or approve transactions creates silent liability.',
+    paragraphs: [
+      'Most AI demos wrap an LLM around an action and hope prompt instructions hold up under adversarial pressure. During active screen-share scams or sudden amount spikes, probabilistic judgment is the wrong layer for the final verdict.',
+      'In PayKavach, the language model has strictly 0% authority over ALLOW, CHALLENGE, or BLOCK decisions. Signals like unfamiliar payee status, active call/screen-share indicators, and amount anomalies evaluate inside a deterministic policy gate in milliseconds.',
+      'Once the deterministic verdict locks, local inference only generates clear, multilingual human explanations so users understand why a payment paused — without ever altering the gate.',
+    ],
+    takeaway: 'Use deterministic rules for authority; reserve LLMs for structured synthesis and clarity.',
+  },
+  {
+    id: 'publishing-known-limits',
+    title: 'Shipping AI Systems and Publishing Where They Break',
+    date: '2025',
+    topic: 'Craft · 日本語',
+    readTime: '3 min read',
+    summary:
+      'Why every project card in my portfolio lists what is simulated, bounded, or untested alongside what works.',
+    paragraphs: [
+      'Inspired by the Japanese craft idea of shokunin (職人), an engineering artifact is only trustworthy once you inspect its seams under load. Hiding synthetic datasets or hardware constraints behind polished screenshots slows everyone down.',
+      'From DrillWise running on Equinor Volve drilling files to ANUMAAN monitoring UAV engine health at 20 Hz with deterministic diagnostics, publishing explicit known limits turns a hackathon build into a real engineering conversation.',
+      'That same habit shows up in my build notes on LinkedIn — documenting retrieval edge cases, failed latencies, and fixes in the open so teams know exactly what they are inheriting.',
+    ],
+    takeaway: 'Honest failure modes earn more trust than inflated benchmark slides.',
+  },
+];
+
