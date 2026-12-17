@@ -878,3 +878,22 @@ export const NAVCORE_METHOD_STEPS = [
   { step: '05', title: 'Benchmark it', detail: 'Test across languages, edge cases, CPU latency, and real inputs.' },
   { step: '06', title: 'Publish the limits', detail: 'Document synthetic gaps, false positives, and remaining failure modes.' },
 ] as const;
+
+export const CURRENT_RESEARCH: ResearchItem[] = [
+  {
+    id: 'agent-workflow-security',
+    title: 'Agent Workflow Security',
+    focus: 'Static Analysis & Tool-Call Linting',
+    summary:
+      'Studying how often public n8n AI workflows let untrusted input reach tools that take actions.',
+    artifact: 'Building a linter that flags unsafe untrusted-input-to-action-tool patterns.',
+  },
+  {
+    id: 'marathi-voice-agents',
+    title: 'Marathi Voice Agents',
+    focus: 'Dialect Speech Robustness',
+    summary:
+      'Investigating where voice agents break on Marathi dialect speech across real-world acoustic and phonetic variations.',
+    artifact: 'Focused error taxonomy on names, numbers, and dates.',
+  },
+];
