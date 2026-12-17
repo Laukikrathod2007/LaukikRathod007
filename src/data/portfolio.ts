@@ -652,4 +652,67 @@ export const PROJECTS: ProjectItem[] = [
     ],
     links: [{ label: 'GitHub (NavCore)', url: 'https://github.com/Laukikrathod2007/NavCore' }],
   },
+  {
+    id: 'sentinel',
+    title: 'SENTINEL',
+    role: 'Solo',
+    context: 'Tech for Tomorrow 2026 · IEEE Computer Society Hackathon, Pune',
+    tier: 'more',
+    repoStatus: 'Private repository',
+    oneLiner: 'Public-interest audit workspace that makes scholarship and welfare decisions easier to question.',
+    description:
+      'A workspace for examining automated decisions and organizing human-reviewed next steps for college scholarship teams, NGOs and community help desks, in English, Marathi and Hindi. A React + TypeScript auditor workspace talks to local FastAPI audit services (5 audit modules, a red-team module and a from-scratch Rényi DP accountant). Reports are Ed25519-signed into a SHA-256 hash chain with a Merkle root, and a human reviewer decides what the findings mean.',
+    categories: ['research', 'ai-systems', 'solo', 'hackathons'],
+    diagramType: 'sentinel',
+    video: '/projects/videos/sentinel-demo.mp4',
+    screenshots: [
+      {
+        src: '/projects/sentinel-landing.webp',
+        alt: 'SENTINEL landing page: make scholarship and welfare decisions easier to question',
+        caption: 'Public-interest audit workspace',
+        position: 'center top',
+      },
+      {
+        src: '/projects/sentinel-workflow.webp',
+        alt: 'SENTINEL workflow: React auditor workspace connected to local FastAPI audit services',
+        caption: 'Auditor workspace → local audit services',
+        position: 'left top',
+      },
+      {
+        src: '/projects/sentinel-probe.webp',
+        alt: 'SENTINEL controlled tests: clean control shows 0 flags, known-flawed control shows 3 of 3 planted signals',
+        caption: 'Controlled tests · 0 flags vs 3 / 3',
+        position: 'center',
+      },
+      {
+        src: '/projects/sentinel-seal.webp',
+        alt: 'SENTINEL tamper-evident report with SHA-256 digest, Merkle root and Ed25519 signature',
+        caption: 'Seal the report · keep interpretation human',
+        position: 'left center',
+      },
+      {
+        src: '/projects/sentinel-folders.webp',
+        alt: 'SENTINEL folder map: frontend, backend audit services and tests',
+        caption: 'Frontend · audit services · evidence ledger',
+        position: 'left top',
+      },
+    ],
+    deterministicNote:
+      'Cryptographic integrity via Ed25519 signatures, SHA-256 hash chains, Merkle roots, and a from-scratch Rényi DP accountant.',
+    knownLimits:
+      'The demo runs locally with controlled synthetic examples and is not connected to MahaDBT, college scholarship systems, or Aaple Sarkar / e-Seva centres. Models are probed only as black boxes; the source repository is private.',
+    highlights: [
+      'Controlled tests: a clean control returns 0 flags and a known-flawed control catches 3 / 3 planted signals.',
+      '5 audit modules plus a red-team module across 28 source files.',
+      '87 passing tests verifying audit invariants and cryptographic ledger integrity.',
+      'Ed25519-signed SHA-256 hash chain with Merkle root and custom Rényi DP accountant.',
+    ],
+    benchmarks: [
+      { label: 'Passing Tests', value: '87' },
+      { label: 'Audit + Red-Team', value: '5 + 1' },
+      { label: 'Source Files', value: '28' },
+    ],
+    stack: ['React', 'TypeScript', 'FastAPI', 'Python', 'Ed25519', 'SHA-256', 'Merkle Root', 'Rényi DP'],
+    links: [],
+  },
 ];
