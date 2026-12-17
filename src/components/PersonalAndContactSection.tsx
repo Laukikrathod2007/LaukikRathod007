@@ -132,13 +132,13 @@ export function PersonalAndContactSection() {
           <div
             onMouseMove={handleContactMove}
             onMouseLeave={() => setContactSheen((prev) => ({ ...prev, active: false }))}
-            className="relative overflow-hidden rounded-xl bg-[#0E0E0F] dark:bg-[#141416] text-[#EDEDEA] border border-[#0E0E0F]/20 dark:border-[#EDEDEA]/15 p-7 md:p-10 lg:p-12"
+            className="relative overflow-hidden rounded-xl bg-[#FAFAF7] text-[#0E0E0F] border border-[#0E0E0F]/12 shadow-[0_1px_2px_rgba(14,14,15,0.04),0_12px_32px_-16px_rgba(14,14,15,0.18)] dark:bg-[#141416] dark:text-[#EDEDEA] dark:border-[#EDEDEA]/15 dark:shadow-none p-7 md:p-10 lg:p-12"
           >
             <div
               className="pointer-events-none absolute inset-0 transition-opacity duration-300"
               style={{
                 opacity: contactSheen.active ? 1 : 0,
-                background: `radial-gradient(360px circle at ${contactSheen.x}% ${contactSheen.y}%, rgba(255, 59, 47, 0.14), rgba(255, 255, 255, 0.04) 40%, transparent 72%)`,
+                background: `radial-gradient(360px circle at ${contactSheen.x}% ${contactSheen.y}%, rgba(255, 59, 47, 0.10), rgba(255, 255, 255, 0.03) 40%, transparent 72%)`,
               }}
               aria-hidden="true"
             />
@@ -147,16 +147,16 @@ export function PersonalAndContactSection() {
               {/* Left Column: Core Identity & Channels */}
               <div className="lg:col-span-6 space-y-6">
                 <div>
-                  <p className="hidden md:block text-xs font-mono font-semibold text-[#FF3B2F] mb-2">
+                  <p className="hidden md:block text-xs font-mono font-semibold text-[#E82C20] dark:text-[#FF3B2F] mb-2">
                     09. Contact
                   </p>
                   <h2
-                    className="font-display text-3xl sm:text-[46px] font-bold tracking-[-0.03em] leading-[1.04] text-[#EDEDEA]"
+                    className="font-display text-3xl sm:text-[46px] font-bold tracking-[-0.03em] leading-[1.04] text-[#0E0E0F] dark:text-[#EDEDEA]"
                     style={{ textWrap: 'balance' }}
                   >
-                    Initialize <span className="font-jp italic font-semibold text-[#FF3B2F]">Connection.</span>
+                    Initialize <span className="font-jp italic font-semibold text-[#E82C20] dark:text-[#FF3B2F]">Connection.</span>
                   </h2>
-                  <p className="mt-3 md:mt-4 text-sm md:text-base leading-relaxed text-[#B4B4B9] max-w-md">
+                  <p className="mt-3 md:mt-4 text-sm md:text-base leading-relaxed text-[#434347] dark:text-[#B4B4B9] max-w-md">
                     {PROFILE.availability}
                   </p>
                 </div>
@@ -164,7 +164,7 @@ export function PersonalAndContactSection() {
                 <div className="flex flex-wrap items-center gap-2.5">
                   <a
                     href={`mailto:${PROFILE.links.email}`}
-                    className="inline-flex items-center gap-2 rounded-md bg-[#EDEDEA] px-4 py-2.5 text-xs font-mono font-semibold text-[#0E0E0F] hover:bg-[#FF3B2F] hover:text-white transition-colors"
+                    className="inline-flex items-center gap-2 rounded-md bg-[#0E0E0F] px-4 py-2.5 text-xs font-mono font-semibold text-[#EDEDEA] hover:bg-[#E82C20] hover:text-white dark:bg-[#EDEDEA] dark:text-[#0E0E0F] dark:hover:bg-[#FF3B2F] dark:hover:text-white transition-colors"
                   >
                     <GmailLogo className="h-3.5 w-3.5" />
                     <span>{PROFILE.links.email}</span>
@@ -173,11 +173,11 @@ export function PersonalAndContactSection() {
                   <button
                     type="button"
                     onClick={handleCopyEmail}
-                    className="inline-flex items-center gap-1.5 rounded-md border border-[#EDEDEA]/25 px-3.5 py-2.5 text-xs font-mono font-medium text-[#EDEDEA] hover:border-[#FF3B2F] transition-colors"
+                    className="inline-flex items-center gap-1.5 rounded-md border border-[#0E0E0F]/20 px-3.5 py-2.5 text-xs font-mono font-medium text-[#0E0E0F] hover:border-[#E82C20] dark:border-[#EDEDEA]/25 dark:text-[#EDEDEA] dark:hover:border-[#FF3B2F] transition-colors"
                   >
                     {copied ? (
                       <>
-                        <Check className="h-3.5 w-3.5 text-[#FF3B2F]" aria-hidden="true" />
+                        <Check className="h-3.5 w-3.5 text-[#E82C20] dark:text-[#FF3B2F]" aria-hidden="true" />
                         <span>Copied</span>
                       </>
                     ) : (
@@ -189,14 +189,14 @@ export function PersonalAndContactSection() {
                   </button>
                 </div>
 
-                <div className="pt-4 border-t border-[#EDEDEA]/12 flex flex-wrap items-center gap-2.5" aria-label="Direct contact channels">
+                <div className="pt-4 border-t border-[#0E0E0F]/10 dark:border-[#EDEDEA]/12 flex flex-wrap items-center gap-2.5" aria-label="Direct contact channels">
                   <a
                     href={PROFILE.links.github}
                     target="_blank"
                     rel="noreferrer"
                     title={PROFILE.links.githubHandle}
                     aria-label="GitHub Profile"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <GitHubLogo className="h-4 w-4" />
                   </a>
@@ -206,7 +206,7 @@ export function PersonalAndContactSection() {
                     rel="noreferrer"
                     title={PROFILE.links.linkedinNote}
                     aria-label="LinkedIn Profile"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <LinkedInLogo className="h-4 w-4" />
                   </a>
@@ -214,7 +214,7 @@ export function PersonalAndContactSection() {
                     href={`mailto:${PROFILE.links.email}`}
                     title={PROFILE.links.email}
                     aria-label="Send email"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <GmailLogo className="h-4 w-4" />
                   </a>
@@ -224,7 +224,7 @@ export function PersonalAndContactSection() {
                     rel="noreferrer"
                     title={`Hugging Face · ${PROFILE.links.huggingfaceHandle}`}
                     aria-label="Hugging Face Profile"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <HuggingFaceLogo className="h-4 w-4" />
                   </a>
@@ -234,7 +234,7 @@ export function PersonalAndContactSection() {
                     rel="noreferrer"
                     title={PROFILE.links.codolioHandle}
                     aria-label="Codolio Profile"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <CodolioLogo className="h-4 w-4" />
                   </a>
@@ -244,7 +244,7 @@ export function PersonalAndContactSection() {
                     rel="noreferrer"
                     title={`Google Developer · ${PROFILE.links.googleDevHandle}`}
                     aria-label="Google Developer Profile"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <GoogleDevLogo className="h-4 w-4" />
                   </a>
@@ -254,7 +254,7 @@ export function PersonalAndContactSection() {
                     rel="noreferrer"
                     title={`Medium · ${PROFILE.links.mediumHandle}`}
                     aria-label="Medium Articles"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <MediumLogo className="h-4 w-4" />
                   </a>
@@ -264,34 +264,34 @@ export function PersonalAndContactSection() {
                     rel="noreferrer"
                     title={`X · ${PROFILE.links.xHandle}`}
                     aria-label="X Profile"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#EDEDEA]/15 bg-[#1B1B1E] text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#0E0E0F]/12 bg-white text-[#0E0E0F] dark:border-[#EDEDEA]/15 dark:bg-[#1B1B1E] dark:text-[#EDEDEA] hover:border-[#FF3B2F] hover:-translate-y-0.5 transition-all"
                   >
                     <XLogo className="h-4 w-4" />
                   </a>
-                  <span className="ml-auto text-[11px] font-mono text-[#8E8E93]">
+                  <span className="ml-auto text-[11px] font-mono text-[#737378] dark:text-[#8E8E93]">
                     {PROFILE.location} · <span className="font-jp">{PROFILE.katakana}</span>
                   </span>
                 </div>
               </div>
 
               {/* Right Column: What to reach out about */}
-              <div className="lg:col-span-6 rounded-lg border border-[#EDEDEA]/15 bg-[#161619] p-5 md:p-6 space-y-4">
-                <span className="text-[11px] font-mono uppercase tracking-wider text-[#FF3B2F]">
+              <div className="lg:col-span-6 rounded-lg border border-[#0E0E0F]/10 bg-white p-5 dark:border-[#EDEDEA]/15 dark:bg-[#161619] md:p-6 space-y-4">
+                <span className="text-[11px] font-mono uppercase tracking-wider text-[#E82C20] dark:text-[#FF3B2F]">
                   What to reach out about
                 </span>
 
-                <div className="divide-y divide-[#EDEDEA]/10 border-t border-[#EDEDEA]/10">
+                <div className="divide-y divide-[#0E0E0F]/10 border-t border-[#0E0E0F]/10 dark:divide-[#EDEDEA]/10 dark:border-[#EDEDEA]/10">
                   {REACH_OUT_TOPICS.map((topic) => (
                     <div key={topic.label} className="py-3 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-                      <span className="text-sm font-mono font-semibold text-[#EDEDEA]">{topic.label}</span>
-                      <span className="text-xs text-[#8E8E93]">{topic.note}</span>
+                      <span className="text-sm font-mono font-semibold text-[#0E0E0F] dark:text-[#EDEDEA]">{topic.label}</span>
+                      <span className="text-xs text-[#737378] dark:text-[#8E8E93]">{topic.note}</span>
                     </div>
                   ))}
                 </div>
 
                 <a
                   href={`mailto:${PROFILE.links.email}`}
-                  className="inline-flex items-center gap-1.5 rounded-md bg-[#EDEDEA] px-4 py-2 text-xs font-mono font-semibold text-[#0E0E0F] hover:bg-[#FF3B2F] hover:text-white transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-[#0E0E0F] px-4 py-2 text-xs font-mono font-semibold text-[#EDEDEA] hover:bg-[#E82C20] hover:text-white dark:bg-[#EDEDEA] dark:text-[#0E0E0F] dark:hover:bg-[#FF3B2F] dark:hover:text-white transition-colors"
                 >
                   <span>Email Me</span>
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
