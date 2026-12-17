@@ -213,3 +213,39 @@ export const ARCHIVED_TOP_HIGHLIGHTS: TopHighlightItem[] = [
     detail: 'Selected for the NVIDIA 6G Program on AI-native wireless systems and GPU-accelerated workflows.',
   },
 ];
+
+export interface ExperienceDetail {
+  lead: string;
+  emphasis?: string;
+  tail?: string;
+}
+
+export interface RichExperienceItem extends ExperienceItem {
+  isCurrent?: boolean;
+  /** Tools used in this role, shown under the bullets. */
+  tech?: string[];
+  richDetails: ExperienceDetail[];
+}
+
+export const EXPERIENCES: RichExperienceItem[] = [
+  {
+    id: 'freelance',
+    role: 'Freelance AI & Automation Developer',
+    organization: 'Independent',
+    period: '2026 – Present',
+    location: 'Remote · India',
+    isCurrent: true,
+    summary: 'Building AI automations and full-stack AI apps for clients and real workflows.',
+    details: [
+      'Built 3+ client automation workflows with n8n, LLM APIs and Supabase for multi-step WhatsApp and email operations.',
+      'Delivered a Marathi-speaking AI voice agent workflow (n8n, Gemini 2.5 Flash, Sarvam AI) for regional-language testing.',
+      'Turned repeated client pain points into reusable automation templates.',
+    ],
+    richDetails: [
+      { lead: 'Built ', emphasis: '3+ client automation workflows', tail: ' with n8n, LLM APIs and Supabase for multi-step WhatsApp and email operations.' },
+      { lead: 'Delivered ', emphasis: 'a Marathi-speaking AI voice agent', tail: ' workflow (n8n, Gemini 2.5 Flash, Sarvam AI) for regional-language testing.' },
+      { lead: 'Turned repeated client pain points into ', emphasis: 'reusable automation templates', tail: '.' },
+    ],
+    tech: ['Python', 'n8n', 'FastAPI', 'Gemini / OpenAI APIs', 'LangGraph', 'Supabase', 'WhatsApp API', 'Docker'],
+  },
+];
