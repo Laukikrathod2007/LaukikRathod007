@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="195 160 725 595">
+  <style>
+    path { fill: #0e0e0f; }
+    @media (prefers-color-scheme: dark) { path { fill: #ededea; } }
+  </style>
+  <path d="M207 323 L385 202 L312 332 L312 604 L535 604 L645 707 L290 707 L207 660 Z"/>
+  <path d="M312 332 L385 202 L385 548 L312 604 Z" opacity="0.42"/>
+  <path d="M457 168 L770 336 C842 375 850 455 786 494 L722 534 L700 548 L614 480 L700 480 C744 479 750 444 712 425 L457 296 Z"/>
+  <path d="M517 553 L597 492 L910 742 L748 742 Z"/>
+</svg>
